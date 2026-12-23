@@ -1,0 +1,18 @@
+[project]
+name = "rpa-mcp-server"
+version = "0.1.0"
+description = "MCP server that lets AI agents drive Windows desktop apps through UI Automation"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.26.0,<2",
+    "pywinauto>=0.6.8; sys_platform == 'win32'",
+    "Pillow>=10.0.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
